@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         YouTube Shorts Blocker (Mobile & Desktop)
-// @namespace    https://github.com/yt-shorts-blocker
+// @namespace    https://github.com/daxi1081-ui/yt-shorts-blocker
 // @version      1.0.0
 // @description  モバイル版・PC版YouTubeからショート動画（棚・下部タブ・動画カード・再生ページ）を完全に排除するユーザースクリプトです。iPhone Safari拡張「Userscripts」対応。
-// @author       yt-shorts-blocker
+// @author       daxi1081-ui
 // @match        https://m.youtube.com/*
 // @match        https://www.youtube.com/*
 // @run-at       document-start
