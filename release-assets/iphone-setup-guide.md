@@ -26,15 +26,16 @@
 
 ### STEP 2：スクリプトファイルをiPhoneに保存する
 
-**方法A：ダウンロードURLから保存する場合（おすすめ）**
-1. iPhoneのSafariで配布用URL（`youtube-hide-shorts.user.js` のRaw URL）を開きます。
-2. 画面下部の共有ボタン（四角に上矢印）→ **「"ファイル"に保存」** をタップします。
-3. 保存先として、**「このiPhone内」**（または「iCloud Drive」）の中に **`Userscripts`** という名前のフォルダを作成し、ファイル名を `youtube-hide-shorts.user.js` のまま保存します。
+**方法A：ダウンロード専用URLから保存する場合（おすすめ・文字化け/ソース表示なし）**
+1. iPhoneのSafariで配布用ダウンロードページ（`https://daxi1081-ui.github.io/yt-shorts-blocker/`）または直接ダウンロードURL（`https://github.com/daxi1081-ui/yt-shorts-blocker/releases/latest/download/youtube-hide-shorts.user.js`）を開きます。
+2. Safariに表示される確認ポップアップで **「ダウンロード」** をタップします（ソースコードが表示されず、そのまま `.user.js` ファイルとして保存されます）。
+3. iPhone標準の **「ファイル」アプリ** を開き、「ダウンロード」フォルダにある `youtube-hide-shorts.user.js` を長押し → **「移動」** から、**「このiPhone内」**（または「iCloud Drive」）に作成した **`Userscripts`** フォルダへ移動します。
 
 **方法B：購入記事（note等）からファイルをダウンロードした場合**
 1. ダウンロード完了後、iPhone標準の **「ファイル」アプリ** を開きます。
 2. 「ダウンロード」フォルダにある `youtube-hide-shorts.user.js` を長押し → **「移動」** を選び、作成した `Userscripts` フォルダ内へ移動します。
 
+> 💡 **豆知識**：Raw URL（`raw.githubusercontent.com`）をSafariで開くと仕様上ソースコードがそのまま画面に表示されます。必ず上記の **ReleasesダウンロードURL** または **専用ダウンロードページ** をお使いください。
 > ⚠️ **注意**：ファイル名の末尾が `.user.js.txt` になっていると動作しません。「ファイル」アプリで長押し →「名称変更」から必ず **`.user.js`** で終わる名前にしてください。
 
 > 📸 **[スクリーンショット挿入②：「ファイル」アプリ内の `Userscripts` フォルダに `youtube-hide-shorts.user.js` が入っている画面]**
