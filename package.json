@@ -1,0 +1,15 @@
+{
+  "name": "yt-shorts-blocker",
+  "version": "1.0.0",
+  "description": "iPhone Safari Userscripts extension script to completely hide YouTube Shorts and redirect /shorts/ URLs to /watch?v=",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "vitest": "^3.2.4"
+  }
+}
